@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HW11 翻譯機</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#3057B5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#EEF2FF</item>
+        <item name="android:navigationBarColor">#172340</item>
+        <item name="android:windowBackground">#F4F6FC</item>
+    </style>
+</resources>
