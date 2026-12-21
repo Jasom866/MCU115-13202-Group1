@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'tw.edu.hw9.weather'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'tw.edu.hw9.weather'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
